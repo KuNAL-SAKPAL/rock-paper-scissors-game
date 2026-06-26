@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+body {
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkdkwjMQNoAYvUajGprcUD3S9evdq62DXxbGmMOPlDmVEi-PtZAYisDW44&s=10");
+    background-size: cover;
+}
+ h1 {
+    color: violet;
+    font-size: 50px;
+    height: 5rem;
+    line-height: 5rem;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+    background-color: #081b31;
+ }
+ h2 {
+    color: brown;
+    font-size: 30px;
+    height: 5rem;
+    line-height: 5rem;
+    font-family:Arial, Helvetica, sans-serif;
+    text-align: center;
+ }
+
+ .choice {
+    height: 165px;
+    width: 165px;
+    border-radius: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+ }
+ #rock {
+    font-size: 100px;
+    object-fit: cover;
+ }
+ #paper {
+    font-size: 100px;
+    object-fit: cover;
+ }
+  #scissors {
+    font-size: 100px;
+    object-fit: cover;
+ }
+ .choices {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    margin: 25px;
+ }
+ .choice:hover {
+    background-color: rgb(108, 108, 209);
+    cursor: pointer;
+ }
+
+
+ .scoreCard {
+    display: flex;
+    justify-content: center;
+    font-size: 25px;
+    gap: 200px;
+    margin-top: 5rem; 
+ }
+ .score {
+    text-align: center;
+ }
+ #userScore {
+    font-size: 5rem;
+ }
+ #compScore {
+    font-size: 5rem;
+ }
+ #drawScore {
+    font-size: 5rem;
+ }
+ .msgBox {
+    font-size: 2rem;
+    margin-top: 5rem;
+    padding: 15px;
+    border-radius: 100px;
+    background-color: rgb(63, 215, 164);
+    display: inline-block ;
+ }
+
+ footer {
+  
+  justify-content: center;
+  padding: 5px;
+  margin-top: 5rem;
+  background-color: #45a1ff;
+  color: white;
+  
+}
