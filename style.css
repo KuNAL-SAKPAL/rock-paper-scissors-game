@@ -4,20 +4,22 @@
     text-align: center;
 }
 body {
-    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkdkwjMQNoAYvUajGprcUD3S9evdq62DXxbGmMOPlDmVEi-PtZAYisDW44&s=10");
-    background-size: cover;
+   background-color: #AA5E7A;
+   
+    /* background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkdkwjMQNoAYvUajGprcUD3S9evdq62DXxbGmMOPlDmVEi-PtZAYisDW44&s=10");
+    background-size: cover; */
 }
  h1 {
-    color: violet;
+    color: rgb(213, 172, 213);
     font-size: 50px;
     height: 5rem;
     line-height: 5rem;
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     text-align: center;
-    background-color: #081b31;
+    background-color: #7C0E44;
  }
  h2 {
-    color: brown;
+    color: rgb(226, 189, 189);
     font-size: 30px;
     height: 5rem;
     line-height: 5rem;
@@ -52,7 +54,7 @@ body {
     margin: 25px;
  }
  .choice:hover {
-    background-color: rgb(108, 108, 209);
+    background-color: rgb(179, 70, 110);
     cursor: pointer;
  }
 
@@ -81,7 +83,7 @@ body {
     margin-top: 5rem;
     padding: 15px;
     border-radius: 100px;
-    background-color: rgb(63, 215, 164);
+    background-color: #D49A9A;
     display: inline-block ;
  }
 
@@ -90,7 +92,7 @@ body {
   justify-content: center;
   padding: 5px;
   margin-top: 5rem;
-  background-color: #45a1ff;
+  background-color: #b578a1;
   color: white;
   
 }
